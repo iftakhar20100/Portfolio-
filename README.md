@@ -114,7 +114,7 @@
   </section>
 
   <footer>
-    <p>© 2025 Your Name. All Rights Reserved.</p>
+    <p>© 2025 Iftakhar ali. All Rights Reserved.</p>
   </footer>
 </body>
 </html>
