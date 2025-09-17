@@ -3,78 +3,105 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Tools Directory</title>
+  <title>AI Tools Directory - Futuristic Edition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: Arial, sans-serif;
     }
     body {
-      background: #f4f4f4;
-      color: #333;
+      background-color: #0a0a1a;
+      color: #e0e0e0;
+      font-family: 'Orbitron', sans-serif;
       line-height: 1.6;
     }
     header {
-      background: #222;
-      color: #fff;
-      padding: 20px 0;
       text-align: center;
+      padding: 40px 20px;
+      border-bottom: 1px solid #00ffff;
+      box-shadow: 0 0 15px #00ffff;
     }
     header h1 {
-      font-size: 2.5rem;
+      font-size: 3rem;
+      color: #00ffff;
+      text-shadow: 0 0 10px #00ffff;
     }
     main {
-      max-width: 1000px;
-      margin: 20px auto;
+      max-width: 1200px;
+      margin: 40px auto;
       padding: 0 20px;
     }
-    section {
-      margin-bottom: 30px;
-      padding: 20px;
-      background: #fff;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    #search-container {
+        text-align: center;
+        margin-bottom: 40px;
     }
-    section h2 {
-      margin-bottom: 25px;
-      color: #333;
-      border-bottom: 3px solid #007BFF;
-      padding-bottom: 10px;
-      font-size: 1.8rem;
+    #search-bar {
+        width: 50%;
+        padding: 15px;
+        font-size: 1rem;
+        background-color: rgba(255, 255, 255, 0.1);
+        border: 1px solid #00ffff;
+        color: #e0e0e0;
+        border-radius: 5px;
+        font-family: 'Orbitron', sans-serif;
     }
-    .tool {
+    #search-bar:focus {
+        outline: none;
+        box-shadow: 0 0 10px #00ffff;
+    }
+    .category {
+      margin-bottom: 40px;
+    }
+    .category h2 {
+      font-size: 2rem;
+      color: #00ffff;
       margin-bottom: 20px;
-      padding: 15px;
-      border-left: 4px solid #007BFF;
-      background-color: #f9f9f9;
+      border-bottom: 1px solid #00ffff;
+      padding-bottom: 10px;
+    }
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .tool-card {
+      background-color: rgba(0, 255, 255, 0.05);
+      border: 1px solid #00ffff;
+      border-radius: 10px;
+      padding: 20px;
       transition: all 0.3s ease;
+      box-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
     }
-    .tool:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    .tool-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px #00ffff;
     }
-    .tool h3 {
-      margin-bottom: 5px;
+    .tool-card h3 {
+      margin-bottom: 10px;
     }
-    .tool a {
+    .tool-card a {
       text-decoration: none;
-      color: #007BFF;
-      font-weight: bold;
+      color: #00ffff;
+      font-size: 1.5rem;
+      font-weight: 700;
     }
-    .tool a:hover {
-      text-decoration: underline;
+    .tool-card a:hover {
+      text-shadow: 0 0 5px #00ffff;
     }
-    .tool p {
-      color: #666;
+    .tool-card p {
+      color: #b0b0b0;
+      font-size: 0.9rem;
     }
     footer {
       text-align: center;
       padding: 20px;
-      background: #222;
-      color: #fff;
-      margin-top: 20px;
+      margin-top: 40px;
+      border-top: 1px solid #00ffff;
+      color: #888;
     }
   </style>
 </head>
@@ -84,113 +111,168 @@
   </header>
 
   <main>
-    <section id="ai-writing">
+    <div id="search-container">
+        <input type="text" id="search-bar" placeholder="Search for tools...">
+    </div>
+
+    <section id="ai-writing" class="category">
       <h2>AI Writing & Editing</h2>
-      <div class="tool">
-        <h3><a href="https://www.jasper.ai/" target="_blank">Jasper</a></h3>
-        <p>A versatile AI writing assistant for creating marketing copy, social media content, and blog outlines.</p>
-      </div>
-      <div class="tool">
-        <h3><a href="https://anyword.com/" target="_blank">Anyword</a></h3>
-        <p>A generative AI tool built to deliver marketing results, with a focus on data-driven optimization.</p>
-      </div>
-      <div class="tool">
-        <h3><a href="https://www.shortwave.com/" target="_blank">Shortwave</a></h3>
-        <p>An AI email assistant with a comprehensive suite of features to manage your inbox.</p>
+      <div class="tools-grid">
+        <div class="tool-card">
+          <h3><a href="https://www.jasper.ai/" target="_blank">Jasper</a></h3>
+          <p>A versatile AI writing assistant for creating marketing copy, social media content, and blog outlines.</p>
+        </div>
+        <div class="tool-card">
+          <h3><a href="https://anyword.com/" target="_blank">Anyword</a></h3>
+          <p>A generative AI tool built to deliver marketing results, with a focus on data-driven optimization.</p>
+        </div>
+        <div class="tool-card">
+          <h3><a href="https://www.shortwave.com/" target="_blank">Shortwave</a></h3>
+          <p>An AI email assistant with a comprehensive suite of features to manage your inbox.</p>
+        </div>
       </div>
     </section>
 
-    <section id="ai-video">
-        <h2>AI Video Generation</h2>
-        <div class="tool">
+    <section id="ai-video" class="category">
+      <h2>AI Video Generation</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
           <h3><a href="https://runwayml.com/" target="_blank">Runway</a></h3>
           <p>A unique approach to AI video generation, allowing you to capture and generate unique videos from prompts.</p>
         </div>
-        <div class="tool">
+        <div class="tool-card">
           <h3><a href="https://filmora.wondershare.com/" target="_blank">Wondershare Filmora</a></h3>
           <p>A streamlined approach to AI video generation, with a suite of AI editing tools to enhance and polish existing video footage.</p>
         </div>
+      </div>
     </section>
 
-    <section id="ai-image">
-        <h2>AI Image Generation & Editing</h2>
-        <div class="tool">
+    <section id="ai-image" class="category">
+      <h2>AI Image Generation & Editing</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
           <h3><a href="https://www.midjourney.com/home" target="_blank">Midjourney</a></h3>
           <p>Consistently produces the best looking AI-generated images with better textures and colors.</p>
         </div>
-        <div class="tool">
+        <div class="tool-card">
           <h3><a href="http://adobe.com/products/photoshop.html" target="_blank">Adobe Photoshop</a></h3>
           <p>The industry-standard image editing software with a range of generative features powered by Adobe Sensei and Firefly AI.</p>
         </div>
+      </div>
     </section>
 
-    <section id="ai-voice-music">
-        <h2>AI Voice & Music Generation</h2>
-        <div class="tool">
+    <section id="ai-voice-music" class="category">
+      <h2>AI Voice & Music Generation</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
           <h3><a href="https://elevenlabs.io/" target="_blank">ElevenLabs</a></h3>
           <p>A comprehensive approach to AI voice generation with a library of ultra-realistic, human-sounding voices.</p>
         </div>
-        <div class="tool">
+        <div class="tool-card">
           <h3><a href="https://suno.com/" target="_blank">Suno</a></h3>
           <p>A streamlined and user-friendly generative AI tool for creating songs with lyrics, vocals, and effects from prompts.</p>
         </div>
+      </div>
     </section>
 
-    <section id="ai-presentations">
-        <h2>AI Presentation Apps</h2>
-        <div class="tool">
+    <section id="ai-presentations" class="category">
+      <h2>AI Presentation Apps</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
           <h3><a href="https://www.beautiful.ai/" target="_blank">Beautiful.ai</a></h3>
           <p>A user-friendly interface that integrates seamlessly with popular design tools and provides AI-powered design automation.</p>
         </div>
-        <div class="tool">
+        <div class="tool-card">
           <h3><a href="https://pitch.com/" target="_blank">Pitch</a></h3>
           <p>An AI presentation maker geared towards sales teams, with a generated presentation structure designed to cover everything you have to talk about.</p>
         </div>
+      </div>
     </section>
 
-    <section id="ai-website-builders">
-        <h2>AI Website Builders</h2>
-        <div class="tool">
+    <section id="ai-website-builders" class="category">
+      <h2>AI Website Builders</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
           <h3><a href="http://wix.com/" target="_blank">Wix</a></h3>
           <p>A household name in the website-building space, with an Artificial Design Intelligence (ADI) tool that streamlines the website creation process.</p>
         </div>
-        <div class="tool">
+        <div class="tool-card">
           <h3><a href="https://www.framer.com/" target="_blank">Framer</a></h3>
           <p>An AI website builder for designers and creative professionals with powerful AI design tools like Auto Layout.</p>
         </div>
+      </div>
     </section>
 
-    <section id="ai-app-builders">
-        <h2>AI App Builders</h2>
-        <div class="tool">
+    <section id="ai-app-builders" class="category">
+      <h2>AI App Builders</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
           <h3><a href="https://www.microsoft.com/en-us/power-platform/products/power-apps" target="_blank">Microsoft Power Apps</a></h3>
           <p>Uses Copilot for that AI touch. You can initiate the app creation process with a simple text prompt describing your desired functionality.</p>
         </div>
-        <div class="tool">
+        <div class="tool-card">
           <h3><a href="https://picoapps.xyz/" target="_blank">Pico</a></h3>
           <p>Turns app development into a straightforward, novice-friendly, prompt-based experience.</p>
         </div>
+      </div>
     </section>
 
-    <section id="ai-chatbots">
-        <h2>AI Chatbots</h2>
-        <div class="tool">
+    <section id="ai-chatbots" class="category">
+      <h2>AI Chatbots</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
           <h3><a href="https://chat.openai.com/" target="_blank">ChatGPT</a></h3>
           <p>The original, the most known, the first of its kind. Can answer questions, search the web, translate, visualize data, write code, and understand audio.</p>
         </div>
-        <div class="tool">
+        <div class="tool-card">
           <h3><a href="https://www.anthropic.com/product" target="_blank">Claude</a></h3>
           <p>The one to beat when it comes to quality writing. Conversations with Claude flow naturally, with responses that are straight to the point.</p>
         </div>
-        <div class="tool">
+        <div class="tool-card">
           <h3><a href="https://zapier.com/ai/chatbot" target="_blank">Zapier Chatbots</a></h3>
           <p>Allows you to design your own custom AI chatbots using an intuitive automation platform.</p>
         </div>
+      </div>
     </section>
   </main>
 
   <footer>
     <p>© 2025 Iftakhar ali. All Rights Reserved.</p>
   </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const searchBar = document.getElementById('search-bar');
+        const categories = document.querySelectorAll('.category');
+
+        searchBar.addEventListener('keyup', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+
+            categories.forEach(category => {
+                const toolCards = category.querySelectorAll('.tool-card');
+                let hasVisibleCards = false;
+
+                toolCards.forEach(card => {
+                    const title = card.querySelector('h3 a').textContent.toLowerCase();
+                    const description = card.querySelector('p').textContent.toLowerCase();
+
+                    if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                        card.style.display = ''; // Show card
+                        hasVisibleCards = true;
+                    } else {
+                        card.style.display = 'none'; // Hide card
+                    }
+                });
+
+                // Now, check if the whole category section should be visible
+                if (hasVisibleCards) {
+                    category.style.display = '';
+                } else {
+                    category.style.display = 'none';
+                }
+            });
+        });
+    });
+  </script>
 </body>
 </html>
